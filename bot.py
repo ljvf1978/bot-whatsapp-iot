@@ -31,9 +31,9 @@ if not all([ACCOUNT_SID, AUTH_TOKEN, TWILIO_WHATSAPP_NUMBER]):
     logging.warning("⚠️ Usando valores de prueba locales. No subas esto a GitHub!")
     ACCOUNT_SID = "AC123"  # Reemplaza con tu Account SID para pruebas
     AUTH_TOKEN = "auth123"  # Reemplaza con tu Auth Token
-    TWILIO_WHATSAPP_NUMBER = "+14155238886"
+    TWILIO_WHATSAPP_NUMBER = "+1886"
     if not MY_NUMBER:
-        MY_NUMBER = "584168939261"
+        MY_NUMBER = ""
 
 # Cliente de Twilio
 client = Client(ACCOUNT_SID, AUTH_TOKEN)
